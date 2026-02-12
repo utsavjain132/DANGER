@@ -1,0 +1,17 @@
+{
+  "name": "github_editor",
+  "version": "1.0.0",
+  "description": "Edit the github contribution graph with random commits",
+  "license": "ISC",
+  "author": "Utsav Jain",
+  "type": "commonjs",
+  "main": "github_green_graph.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@octokit/rest": "*",
+    "dotenv": "^17.2.4",
+    "simple-git": "*"
+  }
+}
